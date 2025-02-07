@@ -1,5 +1,3 @@
-# Importing Resources from Blender to Unreal Engine
-
 This page explains the proper method to import from Blender to Unreal Engine using FBX.
 
 ### **Before Starting**:
